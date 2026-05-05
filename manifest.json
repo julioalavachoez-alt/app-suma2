@@ -1,0 +1,22 @@
+{
+  "name": "JUNICE Calculadora",
+  "short_name": "JUNICE",
+  "description": "Calculadora elegante de suma con descarga de resultados en PDF.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0b1118",
+  "theme_color": "#7f5af0",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

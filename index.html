@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="manifest" href="manifest.json">
+  <title>JUNICE Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div class="brand">
+        <img src="logo.png" alt="Logo JUNICE" class="brand-logo">
+      </div>
+      <h1>Calculadora de suma elegante</h1>
+      <p>Ingresa dos números, suma y descarga el resultado en PDF.</p>
+    </section>
+
+    <section class="calculator-card">
+      <div class="input-group">
+        <label for="number1">Número 1</label>
+        <input id="number1" type="number" placeholder="Ingrese el primer número">
+      </div>
+
+      <div class="input-group">
+        <label for="number2">Número 2</label>
+        <input id="number2" type="number" placeholder="Ingrese el segundo número">
+      </div>
+
+      <div class="actions">
+        <button id="sumButton" class="btn btn-primary">Sumar</button>
+        <button id="downloadButton" class="btn btn-secondary" disabled>Descargar PDF</button>
+      </div>
+
+      <div class="result-panel">
+        <span class="result-label">Resultado:</span>
+        <strong id="resultDisplay">0</strong>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
